@@ -93,7 +93,7 @@ function save(){
  try{localStorage.setItem(CFG.key,JSON.stringify(st));}catch(e){}
  if(!dbref)return;
  clearTimeout(saveT);
- saveT=setTimeout(async()=>{try{await dbref.set({state:JSON.stringify(st)});setMode('shared');}catch(e){canW=false;edit=false;setMode('denied');draw();}},400);
+ saveT=setTimeout(async()=>{try{await dbref.set({state:JSON.stringify(st),updatedAt:firebase.firestore.FieldValue.serverTimestamp()});setMode('shared');}catch(e){canW=false;edit=false;setMode('denied');draw();}},400);
 }
 function chart(){
  let h='<div class="row head"><div class="name">項目</div><div class="tl">';
