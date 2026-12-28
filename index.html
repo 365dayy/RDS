@@ -182,7 +182,7 @@ $('bc').onclick=()=>{
 $('bd').onclick=()=>{if(!armD){armD=true;draw();setTimeout(()=>{armD=false;draw();},4000);return;}armD=false;st.d={};st.rl={};save();draw();say('已還原為預設日期與預設的會議、訪視次數。');};
 $('bk').onclick=()=>{if(!armK){armK=true;draw();setTimeout(()=>{armK=false;draw();},4000);return;}armK=false;st.x={};save();draw();say('已清除所有勾選。');};
 setMode('denied');draw();
-const firebaseConfig={apiKey:"AIzaSyABXW0MU1Ub7OnRv5YdfOHhu7ChK33tYo",authDomain:"rds2027-73785.firebaseapp.com",projectId:"rds2027-73785",storageBucket:"rds2027-73785.firebasestorage.app",messagingSenderId:"583622489037",appId:"1:583622489037:web:5413af52256ae09cda4a84"};
+const firebaseConfig={apiKey:"AIzaSyABXW0MU1uBb70nRv5YdfOHhu7cHk33tYo",authDomain:"rds2027-73785.firebaseapp.com",projectId:"rds2027-73785",storageBucket:"rds2027-73785.firebasestorage.app",messagingSenderId:"583622489037",appId:"1:583622489037:web:5413af52256ae09cda4a84"};
 const AUTHORIZED_EMAILS=["ls27iy37@gmail.com"];
 firebase.initializeApp(firebaseConfig);const auth=firebase.auth(),db=firebase.firestore();
 $('loginBtn').onclick=()=>auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()).catch(e=>{$('authStatus').textContent='登入失敗：'+e.message;});
